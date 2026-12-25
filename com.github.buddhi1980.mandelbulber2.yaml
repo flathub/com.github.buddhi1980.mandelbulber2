@@ -42,8 +42,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/KhronosGroup/OpenCL-Headers.git
-        tag: v2026.05.29
-        commit: 6fe718c31a45fe25151362a72ef041c3a1047cbd
+        tag: v2026.12.21
+        commit: 7bb4d0f409b4f8087e1a978f67f508d6fe9f2e7f
         x-checker-data:
           type: git
           tag-pattern: ^(v[\d.]+)$
@@ -57,8 +57,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/KhronosGroup/OpenCL-CLHPP.git
-        tag: v2026.05.29
-        commit: 5661a0efc215b1e05d3b90315c64f670101fdbde
+        tag: v2026.12.21
+        commit: fc7924e93c2e6e0673c1cb4e49fadd29e47c2a8b
         disable-fsckobjects: true
         x-checker-data:
           type: git
@@ -75,8 +75,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/buddhi1980/mandelbulber2.git
-        tag: '2.34'
-        commit: 109fd69ae62f81ef199575d201a7f381fa5a5744
+        tag: '2.35'
+        commit: 535436ccea745db7b0072c0d16fe1ab2ac47b883
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
