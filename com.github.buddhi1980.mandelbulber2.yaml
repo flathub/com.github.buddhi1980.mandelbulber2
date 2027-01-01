@@ -80,5 +80,3 @@ modules:
         x-checker-data:
           type: git
           tag-pattern: ^([\d.]+)$
-      - type: patch
-        path: patches/mandelbuilber2-appstream.patch
